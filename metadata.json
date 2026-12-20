@@ -1,0 +1,6 @@
+{
+  "name": "YESMIN AI",
+  "description": "JARVIS-inspired multilingual personal AI assistant with live Gemini chat, female Hindi/English/Hinglish voice, safety-confirmed phone controls, and a complete downloadable Kotlin/Jetpack Compose Android Studio project (com.yesmin.ai).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
